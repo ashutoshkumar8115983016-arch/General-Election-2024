@@ -2,11 +2,11 @@
 
 An interactive multi-page Power BI dashboard analyzing the **2024 Indian General Election (Lok Sabha) results** across constituencies, states, and political alliances — built with complex DAX for candidate ranking, vote-share analysis, and geographic mapping.
 
-> ⚠️ **Note:** This is a practice/learning project created by following a tutorial. Data is used for educational and portfolio demonstration purposes only.
+> **Note:** This is a practice/learning project created by following a tutorial. Data is used for educational and portfolio demonstration purposes only.
 
 ---
 
-## 🎯 Project Objective
+## Project Objective
 
 To build a comprehensive election analytics dashboard that answers:
 
@@ -18,43 +18,43 @@ To build a comprehensive election analytics dashboard that answers:
 
 ---
 
-## 🖥️ Dashboard Pages & Previews
+## Dashboard Pages & Previews
 
 The dashboard has **5 report pages**:
 
 ### 1. Overview Analysis
-![Overview Analysis](screenshots/01_overview.png)
+![Overview Analysis](Screenshots/Overview%20Analysis.png)
 - High-level alliance cards: **NDA (292 seats, 54%)**, **I.N.D.I.A. (234 seats, 43%)**, **Other (17 seats, 3%)**
 - Party-wise seat breakdown for both alliances (14 NDA parties, 20 I.N.D.I.A. parties)
 - 543-seat semi-circular parliament visual
 
 ### 2. Constituency Analysis
-![Constituency Analysis](screenshots/02_constituency_analysis.png)
+![Constituency Analysis](Screenshots/Constituency%20Analysis.png)
 - State & Constituency slicers (e.g., Uttar Pradesh → Muzaffarnagar)
 - Top KPI cards: **Total Votes (10,78,669)**, **EVM Votes (10,75,007)**, **Postal Votes (3,662)**, **Total Candidates (12)**
 - Winner / Runner-up / 2nd Runner-up cards with candidate name, party, total votes, and vote share
 - Example: *Harendra Singh Malik (SP) won with 4,70,721 votes — 43.64% share*
 
 ### 3. Political Landscape by State
-![Political Landscape by State](screenshots/03_state_landscape.png)
+![Political Landscape by State](Screenshots/Political%20Landscape%20Analysis.png)
 - State-level alliance seat summary (e.g., Uttar Pradesh: I.N.D.I.A. 43, NDA 36, Other 1)
 - **Constituency map** of the selected state
 - **Party-wise results table** (Party, Alliance, Seats)
 - **Party-wise seat share donut chart**
 
 ### 4. State Demographics Analysis
-![State Demographics Analysis](screenshots/04_state_demographics.png)
+![State Demographics Analysis](Screenshots/State%20Demographic%20Analysis.png)
 - **Filled map** showing total seats / majority alliance by state
 - **Bubble map** showing winning candidates and parties by constituency across India
 
 ### 5. Details Grid
-![Details Grid](screenshots/05_details_grid.png)
+![Details Grid](Screenshots/Details%20Grid.png)
 - Full constituency-wise tabular view: Constituency Name, Winning Candidate, Runner-up Candidate, Party, Alliance, EVM Votes, Postal Votes, Total Votes, Margin
 - Interactive sorting and conditional formatting on vote margins
 
 ---
 
-## 🧱 Data Model
+## Data Model
 
 **Tables used:**
 - `constituencywise_results` — winner details per constituency
@@ -70,9 +70,9 @@ The dashboard has **5 report pages**:
 
 ---
 
-## 🧮 DAX Highlights (22 Key Measures)
+## DAX Highlights (22 Key Measures)
 
-Full DAX reference is in [`DAX_Measures.xlsx`](DAX_Measures.xlsx).
+Full DAX reference is in the `Dashboard & PowerBI` folder (`Dax_s.xlsx`).
 
 | Pattern | Measure | Technique |
 |---|---|---|
@@ -89,7 +89,7 @@ Full DAX reference is in [`DAX_Measures.xlsx`](DAX_Measures.xlsx).
 
 ---
 
-## 📈 Visuals Used
+## Visuals Used
 
 - **KPI Cards** — Total Votes, EVM Votes, Postal Votes, Total Candidates, Alliance seat counts
 - **Semi-circular Parliament Chart** — 543 seats visual
@@ -101,7 +101,7 @@ Full DAX reference is in [`DAX_Measures.xlsx`](DAX_Measures.xlsx).
 
 ---
 
-## 🛠️ Tools Used
+## Tools Used
 
 - **Power BI Desktop** — data modeling, DAX, report design
 - **Power Query** — data cleaning, table shaping, state/constituency mapping
@@ -109,4 +109,5 @@ Full DAX reference is in [`DAX_Measures.xlsx`](DAX_Measures.xlsx).
 
 ---
 
-## 📂 Repository Contents
+## Repository Contents
+
